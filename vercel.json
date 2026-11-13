@@ -22,7 +22,7 @@
       ]
     },
     {
-      "source": "/ficha-tecnica.pdf",
+      "source": "/(ficha-tecnica|quanto-sobra).pdf",
       "headers": [
         {
           "key": "X-Robots-Tag",
