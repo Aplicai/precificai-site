@@ -142,7 +142,23 @@ img {
   font-weight: 600;
   font-size: 13px;
   border-radius: var(--radius-sm);
+  white-space: nowrap;
   transition: background 0.2s ease, transform 0.2s ease;
+}
+
+/* CTA "Começar 7 dias grátis" é mais longo: aperta o menu em telas médias */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links a {
+    white-space: nowrap;
+  }
+
+  .nav-cta {
+    padding: 8px 14px;
+  }
 }
 
 .nav-cta:hover {
@@ -1100,6 +1116,80 @@ img {
   justify-content: center;
 }
 
+/* Plano único (Pro) centralizado, desde 10/12/2026 */
+.pricing-grid-1col {
+  grid-template-columns: minmax(280px, 420px);
+  justify-content: center;
+}
+
+/* Faixa do teste de 7 dias grátis, acima do card Pro */
+.pricing-trial {
+  max-width: 720px;
+  margin: 0 auto 40px;
+  padding: 24px 28px;
+  background: var(--primary);
+  color: var(--text-light);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px var(--shadow-md);
+}
+
+.pricing-trial-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.pricing-trial-tag {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 5px 14px;
+  border-radius: 50px;
+  white-space: nowrap;
+}
+
+.pricing-trial-head h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-light);
+  margin: 0;
+  text-wrap: balance;
+}
+
+.pricing-trial-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.pricing-trial-steps li {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.pricing-trial-steps strong {
+  display: block;
+  color: var(--primary-pale);
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
 /* Sessão 28.9 — variante 3 colunas (Grátis / Pro / Ilimitado) */
 .pricing-grid-3col {
   grid-template-columns: repeat(3, minmax(260px, 1fr));
@@ -1760,6 +1850,20 @@ img {
   .pricing-urgency {
     font-size: 12px;
     padding: 8px 16px;
+  }
+
+  .pricing-trial {
+    padding: 20px 16px;
+    margin-bottom: 32px;
+  }
+
+  .pricing-trial-head h3 {
+    font-size: 16px;
+  }
+
+  .pricing-trial-steps {
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 
   /* Trust */

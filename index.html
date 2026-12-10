@@ -10,7 +10,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Precificaí — Precificação para negócios de alimentação">
-  <meta property="og:description" content="Comece a precificar seus produtos em 5 minutos. Calcule custos, margens e preço certo. Plano gratuito, sem cartão de crédito.">
+  <meta property="og:description" content="Comece a precificar seus produtos em 5 minutos. Calcule custos, margens e preço certo. 7 dias grátis com tudo liberado, sem cartão.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://precificaiapp.com">
   <meta property="og:image" content="https://precificaiapp.com/assets/images/og-cover.png">
@@ -30,11 +30,32 @@
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web, iOS, Android",
     "description": "Sistema de precificação para negócios de alimentação. Calcule custos, margens e preços com base em dados reais.",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "BRL"
-    }
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Pro mensal",
+        "price": "29.90",
+        "priceCurrency": "BRL",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "29.90",
+          "priceCurrency": "BRL",
+          "unitCode": "MON"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro anual (Pix)",
+        "price": "322.90",
+        "priceCurrency": "BRL",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "322.90",
+          "priceCurrency": "BRL",
+          "unitCode": "ANN"
+        }
+      }
+    ]
   }
   </script>
 
@@ -68,10 +89,10 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#como-funciona">Como funciona</a></li>
         <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#planos">Planos</a></li>
+        <li><a href="#planos">Preço</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="https://app.precificaiapp.com/login" class="nav-login">Entrar</a></li>
-        <li><a href="https://app.precificaiapp.com/register" class="nav-cta">Criar conta grátis</a></li>
+        <li><a href="https://app.precificaiapp.com/register" class="nav-cta">Começar 7 dias grátis</a></li>
       </ul>
     </div>
   </nav>
@@ -82,7 +103,7 @@
       <div class="hero-content">
         <div class="hero-badge">
           <span class="hero-badge-icon">&#x2714;&#xFE0F;</span>
-          Plano gratuito até 5 produtos &middot; Sem cartão
+          7 dias grátis com tudo liberado &middot; Sem cartão
         </div>
 
         <h1>Comece a precificar<br><span>em 5 minutos.</span></h1>
@@ -92,7 +113,7 @@
         </p>
 
         <div class="hero-buttons">
-          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg">Criar conta grátis</a>
+          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg">Começar 7 dias grátis</a>
           <a href="#video" class="btn btn-secondary">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
             Ver como funciona (5 min)
@@ -311,7 +332,7 @@
         </div>
         <h3>Com o Precificaí, você troca o achismo por números reais</h3>
         <p>Cada insumo, preparo e embalagem é calculado automaticamente. Você enxerga o custo real, a margem e o preço sugerido de cada produto. Com clareza total.</p>
-        <a href="https://app.precificaiapp.com/register" class="btn btn-white transformation-cta">Criar conta grátis</a>
+        <a href="https://app.precificaiapp.com/register" class="btn btn-white transformation-cta">Começar 7 dias grátis</a>
       </div>
     </div>
   </section>
@@ -502,66 +523,56 @@
   <section class="section section-dark" id="planos">
     <div class="container">
       <div class="section-header animate-on-scroll">
-        <span class="section-label">Planos</span>
-        <h2 class="section-title">Comece grátis. Pague só quando precisar de mais.</h2>
-        <p class="section-subtitle">Dois planos simples. Sem taxa de adesão, sem fidelidade, sem surpresa na fatura.</p>
+        <span class="section-label">Preço</span>
+        <h2 class="section-title">Teste 7 dias grátis.<br>Depois, R$ 29,90 por mês.</h2>
+        <p class="section-subtitle">Um plano só, com tudo incluído. Sem taxa de adesão, sem fidelidade, sem surpresa na fatura.</p>
       </div>
 
-      <div class="pricing-grid animate-on-scroll pricing-grid-2col">
-        <!-- Plano Gratuito -->
-        <div class="pricing-card">
-          <h3>Grátis</h3>
-          <p class="pricing-desc">Pra organizar e começar a precificar</p>
-          <div class="pricing-value">
-            <span class="free-text">R$ 0</span>
-            <span class="period">/mês para sempre</span>
-          </div>
-          <ul class="pricing-features">
-            <li><span class="pricing-check">&#x2705;</span> Até <strong>5 produtos</strong> cadastrados</li>
-            <li><span class="pricing-check">&#x2705;</span> Até <strong>5 combos/kits</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> Insumos, preparos e embalagens &mdash; sem limite</li>
-            <li><span class="pricing-check">&#x2705;</span> Ficha técnica completa com custo automático</li>
-            <li><span class="pricing-check">&#x2705;</span> Painel financeiro (margem, markup, CMV)</li>
-            <li><span class="pricing-check">&#x2705;</span> Preço sugerido em cada produto</li>
-            <li><span class="pricing-check">&#x2705;</span> Relatório geral</li>
-            <li><span class="pricing-check">&#x2705;</span> Funciona no celular e no computador</li>
-            <li><span class="pricing-check">&#x2705;</span> Suporte por e-mail</li>
-          </ul>
-          <a href="https://app.precificaiapp.com/register" class="btn btn-outline">Criar conta grátis</a>
+      <!-- Modelo desde 10/12/2026: sem plano grátis. Teste de 7 dias com tudo liberado,
+           depois só leitura até assinar o Pro (único plano pago). -->
+      <div class="pricing-trial animate-on-scroll">
+        <div class="pricing-trial-head">
+          <span class="pricing-trial-tag">7 dias grátis</span>
+          <h3>Comece com tudo liberado. Sem cartão.</h3>
         </div>
+        <ol class="pricing-trial-steps">
+          <li><strong>Hoje</strong><span>Você cria a conta e usa tudo por 7 dias.</span></li>
+          <li><strong>Depois de 7 dias</strong><span>A conta fica só leitura. Você vê tudo e nada é apagado.</span></li>
+          <li><strong>Quando assinar</strong><span>Tudo volta a ficar liberado para editar.</span></li>
+        </ol>
+      </div>
 
-        <!-- Plano Pro — faixa única paga (13/10/2026): libera tudo, sem teto -->
+      <div class="pricing-grid animate-on-scroll pricing-grid-1col">
+        <!-- Plano Pro: único plano pago, libera tudo -->
         <div class="pricing-card featured">
-          <div class="pricing-popular">Mais escolhido</div>
+          <div class="pricing-popular">Tudo incluído</div>
           <h3>Pro</h3>
-          <p class="pricing-desc">Tudo liberado, sem teto de cardápio</p>
+          <p class="pricing-desc">Tudo liberado, sem limite de cardápio</p>
           <div class="pricing-value">
             <span class="currency">R$</span>
             <span class="amount">29</span><span class="amount-decimal">,90</span>
-            <span class="period">/mês</span>
+            <span class="period">/mês no cartão</span>
           </div>
           <p class="pricing-annual">ou <strong>R$ 322,90/ano</strong> no Pix <span class="pricing-discount">−10%</span></p>
           <ul class="pricing-features">
             <li><span class="pricing-check">&#x2705;</span> <strong>Produtos e combos ilimitados</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> Insumos, preparos e embalagens &mdash; sem limite</li>
+            <li><span class="pricing-check">&#x2705;</span> Insumos, preparos e embalagens sem limite</li>
             <li><span class="pricing-check">&#x2705;</span> Ficha técnica completa com custo automático</li>
-            <li><span class="pricing-check">&#x2705;</span> Painel financeiro (margem, markup, CMV)</li>
             <li><span class="pricing-check">&#x2705;</span> Preço sugerido em cada produto</li>
-            <li><span class="pricing-check">&#x2705;</span> <strong>Módulo Delivery completo (iFood, Rappi, próprio)</strong></li>
+            <li><span class="pricing-check">&#x2705;</span> Painel financeiro com custo e margem</li>
+            <li><span class="pricing-check">&#x2705;</span> <strong>Delivery: iFood, Rappi e entrega própria</strong></li>
             <li><span class="pricing-check">&#x2705;</span> <strong>Lista de compras automática</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> <strong>Relatório geral e de insumos</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> <strong>Exportação de fichas em PDF</strong></li>
-            <li><span class="pricing-check">&#x2b50;</span> <strong>Ranking de Produtos &middot; Engenharia de Cardápio (Matriz BCG)</strong></li>
+            <li><span class="pricing-check">&#x2705;</span> <strong>Relatórios e fichas em PDF</strong></li>
+            <li><span class="pricing-check">&#x2b50;</span> <strong>Ranking de produtos: o que vende mais e o que dá mais lucro</strong></li>
             <li><span class="pricing-check">&#x2705;</span> Funciona no celular e no computador</li>
             <li><span class="pricing-check">&#x2705;</span> Suporte por e-mail</li>
           </ul>
-          <a href="https://app.precificaiapp.com/register" class="btn btn-primary">Assinar Pro</a>
-          <div class="pricing-guarantee">Começa no grátis. Faz upgrade quando precisar.</div>
+          <a href="https://app.precificaiapp.com/register" class="btn btn-primary">Começar 7 dias grátis</a>
+          <div class="pricing-guarantee">Cancele quando quiser. O acesso continua até o fim do período pago.</div>
         </div>
-
       </div>
 
-      <p class="pricing-note animate-on-scroll">Sem cartão de crédito pra começar. Cancele em 1 clique a qualquer momento.</p>
+      <p class="pricing-note animate-on-scroll">Sem cartão pra começar. Você só paga se decidir assinar.</p>
     </div>
   </section>
 
@@ -611,11 +622,11 @@
 
         <div class="faq-item">
           <button class="faq-question">
-            Posso começar grátis e mudar de plano depois?
+            Como funcionam os 7 dias grátis?
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-answer">
-            <p>Sim. O plano gr&aacute;tis permite at&eacute; <strong>5 produtos</strong> com acesso completo. Quando precisar de mais, assine o Pro por R$ 29,90/m&ecirc;s e tudo fica liberado, sem teto de produtos. Seus dados s&atilde;o mantidos e voc&ecirc; n&atilde;o perde nada.</p>
+            <p>Ao criar a conta, voc&ecirc; usa tudo por <strong>7 dias</strong>, sem cart&atilde;o. Depois disso, a conta fica s&oacute; leitura: voc&ecirc; continua vendo tudo, mas n&atilde;o edita. Nada &eacute; apagado. Para voltar a editar, assine o Pro por <strong>R$ 29,90 por m&ecirc;s</strong> no cart&atilde;o ou <strong>R$ 322,90 por ano</strong> no Pix.</p>
           </div>
         </div>
 
@@ -625,7 +636,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-answer">
-            <p>Sem fidelidade nenhuma. Você pode cancelar a qualquer momento, sem burocracia. E o plano gratuito não precisa nem de cartão de crédito para começar.</p>
+            <p>Sem fidelidade nenhuma. Você cancela quando quiser, sem burocracia. O acesso continua até o fim do período que você já pagou. E para testar os 7 dias grátis, você não precisa de cartão.</p>
           </div>
         </div>
 
@@ -667,15 +678,15 @@
     <div class="container">
       <div class="cta-content animate-on-scroll">
         <h2>Em 5 minutos você sabe o preço certo de cada produto.</h2>
-        <p>Plano gr&aacute;tis at&eacute; 5 produtos. Sem cart&atilde;o de cr&eacute;dito. Sem fidelidade. Cancele em 1 clique.</p>
+        <p>7 dias gr&aacute;tis com tudo liberado. Sem cart&atilde;o. Depois, R$ 29,90 por m&ecirc;s. Sem fidelidade.</p>
         <div class="cta-buttons">
-          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg" id="cta-final">Criar conta grátis</a>
-          <a href="#planos" class="btn btn-secondary">Ver planos</a>
+          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg" id="cta-final">Começar 7 dias grátis</a>
+          <a href="#planos" class="btn btn-secondary">Ver preço</a>
         </div>
         <div class="cta-trust-line">
           <span>Sem cartão</span>
           <span>Em conformidade com a LGPD</span>
-          <span>Cancele em 1 clique</span>
+          <span>Cancele quando quiser</span>
         </div>
       </div>
     </div>
@@ -700,7 +711,7 @@
 
   <!-- ========== FLOATING CTA ========== -->
   <a href="https://app.precificaiapp.com/register" class="floating-cta" id="floatingCta">
-    <span>Começar Grátis &#x2192;</span>
+    <span>Começar 7 dias grátis &#x2192;</span>
   </a>
 
   <!-- ========== SCRIPTS ========== -->
