@@ -7,21 +7,22 @@
   <meta name="description" content="Sistema de precificação para confeitarias, hamburguerias, pizzarias, restaurantes, padarias, marmitarias, açaíterias, cafeterias, sorveterias, salgaderias e culinária japonesa. Controle custos, entenda margens e defina preços com base em dados reais.">
   <meta name="theme-color" content="#004d47">
   <meta name="facebook-domain-verification" content="45b5hwikwairpnze4ph85qhfsb9kxg" />
+  <link rel="canonical" href="https://precificaiapp.com/">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Precificaí — Precificação para negócios de alimentação">
-  <meta property="og:description" content="Comece a precificar seus produtos em 5 minutos. Calcule custos, margens e preço certo. 7 dias grátis com tudo liberado, sem cartão.">
+  <meta property="og:title" content="Precificaí — Você está cobrando certo?">
+  <meta property="og:description" content="Descubra em minutos o preço certo de cada produto, com todos os custos na conta. 7 dias grátis, sem cartão.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://precificaiapp.com">
   <meta property="og:image" content="https://precificaiapp.com/assets/images/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Precificaí — Precificação para negócios de alimentação">
-  <meta name="twitter:description" content="Comece a precificar seus produtos em 5 minutos.">
+  <meta name="twitter:title" content="Precificaí — Você está cobrando certo?">
+  <meta name="twitter:description" content="Descubra em minutos o preço certo de cada produto. 7 dias grátis, sem cartão.">
   <meta name="twitter:image" content="https://precificaiapp.com/assets/images/og-cover.png">
 
-  <!-- Schema.org -->
+  <!-- Schema.org: só o plano Pro (mensal no cartão, anual no Pix) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -58,11 +59,40 @@
     ]
   }
   </script>
+  <!-- Schema.org: as mesmas 4 perguntas da seção "Dúvidas" -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Preciso de cartão para testar?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Não. Você cria a conta e usa tudo por 7 dias sem cadastrar cartão." }
+      },
+      {
+        "@type": "Question",
+        "name": "Funciona no celular?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sim. Funciona no celular e no computador, e seus dados ficam salvos na nuvem." }
+      },
+      {
+        "@type": "Question",
+        "name": "E se eu não assinar depois do teste?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sua conta fica só para ver: você continua vendo tudo, mas não edita. Nada é apagado." }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso cancelar quando quiser?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sim, sem fidelidade e sem burocracia. O acesso continua até o fim do período pago." }
+      }
+    ]
+  }
+  </script>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/images/logo-icon-green.png">
@@ -72,646 +102,198 @@
 </head>
 <body>
 
-  <!-- ========== NAVIGATION ========== -->
-  <nav class="nav" id="nav">
+  <!-- ========== NAVEGAÇÃO ========== -->
+  <nav class="nav" id="nav" aria-label="Principal">
     <div class="container nav-inner">
-      <a href="#" class="nav-logo">
-        <img src="assets/images/logo-nova-original.png"
-             alt="Precificaí">
+      <a href="#inicio" class="nav-logo">
+        <img src="assets/images/logo-nova-original.png" alt="Precificaí" width="182" height="44">
       </a>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#como-funciona">Como funciona</a></li>
-        <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#planos">Preço</a></li>
-        <li><a href="#faq">FAQ</a></li>
+      <ul class="nav-links">
+        <li class="nav-desktop"><a href="#como-funciona">Como funciona</a></li>
+        <li class="nav-desktop"><a href="#planos">Preço</a></li>
+        <li class="nav-desktop"><a href="#faq">Dúvidas</a></li>
         <li><a href="https://app.precificaiapp.com/login" class="nav-login">Entrar</a></li>
-        <li><a href="https://app.precificaiapp.com/register" class="nav-cta">Começar 7 dias grátis</a></li>
+        <li class="nav-desktop"><a href="https://app.precificaiapp.com/register" class="nav-cta">Testar 7 dias grátis</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- ========== HERO ========== -->
-  <section class="hero" id="inicio">
-    <div class="container hero-inner">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="hero-badge-icon">&#x2714;&#xFE0F;</span>
-          7 dias grátis com tudo liberado &middot; Sem cartão
+  <main>
+    <!-- ========== TOPO ========== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Você está cobrando certo?</h1>
+          <p class="hero-subtitle">Descubra em minutos o preço certo de cada produto, com todos os custos na conta.</p>
+          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg">Testar 7 dias grátis</a>
+          <p class="hero-note">Sem cartão &middot; Funciona no celular</p>
         </div>
 
-        <h1>Comece a precificar<br><span>em 5 minutos.</span></h1>
-
-        <p class="hero-subtitle">
-          Aplique um Kit de Início do seu segmento, ajuste os preços reais dos seus fornecedores e veja exatamente quanto precisa cobrar pra ter lucro. Para confeitarias, hamburguerias, padarias, restaurantes, pizzarias, marmitarias, açaíterias, cafeterias e mais.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg">Começar 7 dias grátis</a>
-          <a href="#video" class="btn btn-secondary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-            Ver como funciona (5 min)
-          </a>
-        </div>
-
-        <div class="hero-trust">
-          <div class="hero-trust-item">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            Pronto em 5 minutos
+        <!-- Cartão de exemplo: o "uau" em linguagem de balcão -->
+        <div class="example-card">
+          <div class="example-head">
+            <span class="example-name">Brigadeiro</span>
+            <span class="example-tag">Exemplo</span>
           </div>
-          <div class="hero-trust-item">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-            Funciona no celular
+          <div class="example-row">
+            <span>Você cobra</span>
+            <span class="example-old">R$ 1,20</span>
           </div>
-          <div class="hero-trust-item">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Em reais e em PT-BR
+          <div class="example-row example-row-right">
+            <span>O preço certo é</span>
+            <span class="example-new">R$ 1,49</span>
           </div>
+          <p class="example-loss">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Você perde <strong>R$ 0,29</strong> em cada um</span>
+          </p>
         </div>
       </div>
+    </section>
 
-      <div class="hero-visual">
-        <!-- Phone frame mockup -->
-        <div class="phone-frame">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <div class="mockup-app-header">
-              <span class="mockup-app-title">Meus Produtos</span>
-            </div>
-            <div class="mockup-metrics">
-              <div class="mockup-metric-card">
-                <div class="mockup-metric-label">Margem Média</div>
-                <div class="mockup-metric-value green">38%</div>
-              </div>
-              <div class="mockup-metric-card">
-                <div class="mockup-metric-label">CMV</div>
-                <div class="mockup-metric-value teal">34%</div>
-              </div>
-              <div class="mockup-metric-card">
-                <div class="mockup-metric-label">Markup</div>
-                <div class="mockup-metric-value blue">2.4x</div>
-              </div>
-            </div>
-            <div class="mockup-product-list">
-              <div class="mockup-product-item">
-                <span class="mockup-prod-dot" style="background: #8B4513"></span>
-                <div class="mockup-prod-info">
-                  <span class="mockup-prod-name">Bolo de Chocolate</span>
-                  <span class="mockup-prod-cost">Custo R$ 18,50</span>
-                </div>
-                <div class="mockup-prod-right">
-                  <span class="mockup-prod-margin positive">52%</span>
-                  <span class="mockup-prod-price">R$ 55,00</span>
-                </div>
-              </div>
-              <div class="mockup-product-item">
-                <span class="mockup-prod-dot" style="background: #D2691E"></span>
-                <div class="mockup-prod-info">
-                  <span class="mockup-prod-name">Brigadeiro (un)</span>
-                  <span class="mockup-prod-cost">Custo R$ 0,85</span>
-                </div>
-                <div class="mockup-prod-right">
-                  <span class="mockup-prod-margin positive">66%</span>
-                  <span class="mockup-prod-price">R$ 3,50</span>
-                </div>
-              </div>
-              <div class="mockup-product-item">
-                <span class="mockup-prod-dot" style="background: #F4C542"></span>
-                <div class="mockup-prod-info">
-                  <span class="mockup-prod-name">Torta de Limão</span>
-                  <span class="mockup-prod-cost">Custo R$ 22,30</span>
-                </div>
-                <div class="mockup-prod-right">
-                  <span class="mockup-prod-margin warning">28%</span>
-                  <span class="mockup-prod-price">R$ 31,00</span>
-                </div>
-              </div>
-              <div class="mockup-product-item">
-                <span class="mockup-prod-dot" style="background: #7B2D8E"></span>
-                <div class="mockup-prod-info">
-                  <span class="mockup-prod-name">Açaí 500ml</span>
-                  <span class="mockup-prod-cost">Custo R$ 7,40</span>
-                </div>
-                <div class="mockup-prod-right">
-                  <span class="mockup-prod-margin negative">8%</span>
-                  <span class="mockup-prod-price">R$ 8,00</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== SOCIAL PROOF BAR ========== -->
-  <section class="social-proof-bar">
-    <div class="container">
-      <div class="proof-items">
-        <div class="proof-item">
-          <span>Feito para MEIs e pequenos negócios</span>
-        </div>
-        <div class="proof-divider"></div>
-        <div class="proof-item">
-          <span>Confeitarias, hamburguerias, pizzarias, padarias e mais</span>
-        </div>
-        <div class="proof-divider"></div>
-        <div class="proof-item">
-          <span>Descubra sua margem real de lucro</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== COMO FUNCIONA ========== -->
-  <section class="section" id="como-funciona">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-label">Como funciona</span>
-        <h2 class="section-title">3 passos simples. Zero complicação.</h2>
-        <p class="section-subtitle">Se você sabe usar WhatsApp, sabe usar o Precificaí.</p>
-      </div>
-
-      <div class="steps-grid animate-on-scroll">
-        <div class="step-card">
-          <div class="step-number">1</div>
-          <h3>Cadastre seus insumos</h3>
-          <p>Adicione seus ingredientes com os preços que você paga. Já temos um Kit de Início para acelerar.</p>
-        </div>
-        <div class="step-connector">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-        </div>
-        <div class="step-card">
-          <div class="step-number">2</div>
-          <h3>Monte suas fichas técnicas</h3>
-          <p>Selecione ingredientes e quantidades. O custo é calculado na hora, automaticamente.</p>
-        </div>
-        <div class="step-connector">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-        </div>
-        <div class="step-card">
-          <div class="step-number">3</div>
-          <h3>Veja o preço certo</h3>
-          <p>O sistema mostra o preço sugerido com base no seu custo real, despesas e margem. Simples assim.</p>
-        </div>
-      </div>
-
-      <!-- Vídeo tutorial: só a capa carrega com a página; o player do YouTube
-           (versão sem cookie) entra no clique. -->
-      <div class="video-demo animate-on-scroll" id="video">
-        <button type="button" class="video-facade" data-video-id="qG2BFhvEFkU" aria-label="Assistir o vídeo: do primeiro acesso ao preço certo do seu produto">
-          <img src="https://i.ytimg.com/vi/qG2BFhvEFkU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
-          <span class="video-play" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          </span>
-          <span class="video-duration" aria-hidden="true">4:48</span>
-        </button>
-        <p class="video-caption">Veja na prática, em 5 minutos: do primeiro acesso ao preço sugerido do seu produto.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== VISUAL SEPARATOR ========== -->
-  <div class="section-divider">
-    <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none">
-      <path d="M0 40 Q300 0 600 20 Q900 40 1200 0 L1200 40 L0 40Z" fill="var(--background)"/>
-    </svg>
-  </div>
-
-  <!-- ========== DORES / PROBLEMAS ========== -->
-  <section class="section section-dark" id="problemas">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-label">Isso soa familiar?</span>
-        <h2 class="section-title">Você trabalha duro, mas no final do mês o dinheiro some?</h2>
-        <p class="section-subtitle">A verdade é que a maioria dos donos de negócios de alimentação define preços no feeling. E o resultado? Margem apertada, lucro invisível e muita frustração.</p>
-      </div>
-
-      <div class="problems-grid animate-on-scroll">
-        <div class="problem-card">
-          <div class="problem-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-          </div>
-          <div>
-            <h3>"Cobro o mesmo que a concorrência"</h3>
-            <p>Sem saber o custo real de cada produto, qualquer preço que você define pode estar errado. Para mais ou para menos. E você nem percebe.</p>
-          </div>
-        </div>
-
-        <div class="problem-card">
-          <div class="problem-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-          </div>
-          <div>
-            <h3>"Vendo bastante, mas não sobra"</h3>
-            <p>Você trabalha o dia todo, vende bem, mas no fim do mês o dinheiro não aparece. A margem pode estar sendo corroída sem você perceber.</p>
-          </div>
-        </div>
-
-        <div class="problem-card">
-          <div class="problem-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-          </div>
-          <div>
-            <h3>"O delivery está me dando prejuízo"</h3>
-            <p>Taxas de plataformas, embalagens extras e frete: sem calcular tudo junto, o delivery pode dar prejuízo disfarçado de faturamento.</p>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="transformation animate-on-scroll">
-        <div class="transformation-arrow">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-        </div>
-        <h3>Com o Precificaí, você troca o achismo por números reais</h3>
-        <p>Cada insumo, preparo e embalagem é calculado automaticamente. Você enxerga o custo real, a margem e o preço sugerido de cada produto. Com clareza total.</p>
-        <a href="https://app.precificaiapp.com/register" class="btn btn-white transformation-cta">Começar 7 dias grátis</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FUNCIONALIDADES ========== -->
-  <section class="section" id="funcionalidades">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-label">Funcionalidades</span>
-        <h2 class="section-title">Tudo num só lugar. Sem complicação.</h2>
-        <p class="section-subtitle">Módulos integrados que cobrem da matéria-prima ao preço de venda, incluindo delivery.</p>
-      </div>
-
-      <div class="features-grid animate-on-scroll">
-        <div class="feature-card">
-          <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-          <h3>Financeiro</h3>
-          <p>Configure faturamento, despesas fixas e variáveis. O sistema calcula seu ponto de equilíbrio e a margem necessária.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
-          <h3>Insumos</h3>
-          <p>Cadastre matérias-primas com preço, unidade e rendimento. Quando o preço muda, tudo recalcula automaticamente.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
-          <h3>Embalagens</h3>
-          <p>Controle o custo de caixas, sacolas, potes e etiquetas. Tudo vinculado ao produto final.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
-          <h3>Preparos</h3>
-          <p>Monte receitas intermediárias como molhos, massas e caldos. Calcule custo por porção e reaproveite no cardápio.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
-          <h3>Produtos</h3>
-          <p>Ficha técnica completa. Veja custo unitário, markup, margem e preço sugerido lado a lado.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
-          <h3>Ranking de Produtos</h3>
-          <p>Veja quais produtos vendem mais, dão mais lucro ou precisam sair do menu. Decida com dados, não com achismo.</p>
-        </div>
-
-        <!-- Delivery — card especial full width -->
-        <div class="feature-card feature-card-full">
-          <div>
-            <div class="feature-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
-            <h3>Delivery</h3>
-            <p>Configure taxas de plataforma, custo de embalagem extra e frete. Veja o preço que você precisa cobrar no delivery para manter a mesma margem do balcão.</p>
-          </div>
-          <div class="delivery-breakdown">
-            <div class="delivery-row delivery-row-header">
-              <span>Exemplo: hambúrguer artesanal — R$ 28 no balcão</span>
-            </div>
-            <div class="delivery-row delivery-row-negative">
-              <div class="delivery-row-left">
-                <span>&#x274C;</span>
-                <span>Taxa iFood (27%)</span>
-              </div>
-              <span class="delivery-value negative">-R$ 7,56</span>
-            </div>
-            <div class="delivery-row delivery-row-negative">
-              <div class="delivery-row-left">
-                <span>&#x274C;</span>
-                <span>Embalagem delivery</span>
-              </div>
-              <span class="delivery-value negative">-R$ 2,80</span>
-            </div>
-            <div class="delivery-row delivery-row-result">
-              <div class="delivery-row-left">
-                <span>&#x2705;</span>
-                <span>Preço sugerido no iFood</span>
-              </div>
-              <span class="delivery-value result">R$ 38,40</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== VISUAL SEPARATOR ========== -->
-  <div class="section-divider section-divider-flip">
-    <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none">
-      <path d="M0 0 Q300 40 600 20 Q900 0 1200 40 L1200 0 L0 0Z" fill="var(--surface)"/>
-    </svg>
-  </div>
-
-  <!-- Sessão 28.8 — Seção de depoimentos REMOVIDA até ter casos reais
-       (CDC Art. 37 + Lei 8.078 — depoimentos fictícios são publicidade enganosa). -->
-
-
-  <!-- ========== BENEFICIOS ========== -->
-  <section class="section" id="beneficios">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-label">Benefícios</span>
-        <h2 class="section-title">Mais controle. Menos dor de cabeça.</h2>
-        <p class="section-subtitle">Não é só calcular preço. É ter clareza sobre cada número do seu negócio para tomar decisões com confiança.</p>
-      </div>
-
-      <div class="benefits-grid animate-on-scroll">
-        <div class="benefits-list">
-          <div class="benefit-item">
-            <div class="benefit-check">
-              <span>&#x2705;</span>
-            </div>
-            <div>
-              <h4>Custo real de cada produto</h4>
-              <p>Saiba exatamente quanto custa produzir cada item, considerando insumos, preparos e embalagens.</p>
-            </div>
-          </div>
-
-          <div class="benefit-item">
-            <div class="benefit-check">
-              <span>&#x2705;</span>
-            </div>
-            <div>
-              <h4>Preço de venda seguro</h4>
-              <p>O sistema sugere o preço com base na margem que você precisa. Você decide, mas com dados na mão.</p>
-            </div>
-          </div>
-
-          <div class="benefit-item">
-            <div class="benefit-check">
-              <span>&#x2705;</span>
-            </div>
-            <div>
-              <h4>Rentabilidade visível</h4>
-              <p>Margem, markup, CMV e ponto de equilíbrio num único painel. Sem planilha complicada.</p>
-            </div>
-          </div>
-
-          <div class="benefit-item">
-            <div class="benefit-check">
-              <span>&#x2705;</span>
-            </div>
-            <div>
-              <h4>Visão estratégica do cardápio</h4>
-              <p>A Matriz BCG mostra quais produtos merecem destaque e quais estão pesando no menu.</p>
-            </div>
-          </div>
-
-          <div class="benefit-item">
-            <div class="benefit-check">
-              <span>&#x2705;</span>
-            </div>
-            <div>
-              <h4>Delivery sob controle</h4>
-              <p>Calcule o preço certo para cada plataforma. Sem surpresas no fim do mês.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="benefits-highlight">
-          <div class="benefits-highlight-stat">
-            <div class="value">100%</div>
-            <div class="label">dos custos calculados automaticamente</div>
-          </div>
-          <div class="benefits-highlight-stat">
-            <div class="value">7</div>
-            <div class="label">módulos integrados num só sistema</div>
-          </div>
-          <div class="benefits-highlight-stat">
-            <div class="value">0</div>
-            <div class="label">planilhas necessárias</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== VISUAL SEPARATOR ========== -->
-  <div class="section-divider">
-    <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none">
-      <path d="M0 40 Q300 0 600 20 Q900 40 1200 0 L1200 40 L0 40Z" fill="var(--background)"/>
-    </svg>
-  </div>
-
-  <!-- ========== PLANOS ========== -->
-  <section class="section section-dark" id="planos">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-label">Preço</span>
-        <h2 class="section-title">Teste 7 dias grátis.<br>Depois, R$ 29,90 por mês.</h2>
-        <p class="section-subtitle">Um plano só, com tudo incluído. Sem taxa de adesão, sem fidelidade, sem surpresa na fatura.</p>
-      </div>
-
-      <!-- Modelo desde 10/12/2026: sem plano grátis. Teste de 7 dias com tudo liberado,
-           depois só leitura até assinar o Pro (único plano pago). -->
-      <div class="pricing-trial animate-on-scroll">
-        <div class="pricing-trial-head">
-          <span class="pricing-trial-tag">7 dias grátis</span>
-          <h3>Comece com tudo liberado. Sem cartão.</h3>
-        </div>
-        <ol class="pricing-trial-steps">
-          <li><strong>Hoje</strong><span>Você cria a conta e usa tudo por 7 dias.</span></li>
-          <li><strong>Depois de 7 dias</strong><span>A conta fica só leitura. Você vê tudo e nada é apagado.</span></li>
-          <li><strong>Quando assinar</strong><span>Tudo volta a ficar liberado para editar.</span></li>
+    <!-- ========== COMO FUNCIONA ========== -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <h2 class="section-title">Como funciona</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            </span>
+            <span>Mande a foto do cardápio ou escolha seu segmento</span>
+          </li>
+          <li class="step">
+            <span class="step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </span>
+            <span>Ajuste o preço que você paga nos ingredientes</span>
+          </li>
+          <li class="step">
+            <span class="step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </span>
+            <span>Veja o preço certo de cada produto</span>
+          </li>
         </ol>
       </div>
+    </section>
 
-      <div class="pricing-grid animate-on-scroll pricing-grid-1col">
-        <!-- Plano Pro: único plano pago, libera tudo -->
-        <div class="pricing-card featured">
-          <div class="pricing-popular">Tudo incluído</div>
-          <h3>Pro</h3>
-          <p class="pricing-desc">Tudo liberado, sem limite de cardápio</p>
-          <div class="pricing-value">
-            <span class="currency">R$</span>
-            <span class="amount">29</span><span class="amount-decimal">,90</span>
-            <span class="period">/mês no cartão</span>
-          </div>
-          <p class="pricing-annual">ou <strong>R$ 299,00/ano</strong> no Pix <span class="pricing-discount">2 meses grátis</span></p>
-          <ul class="pricing-features">
-            <li><span class="pricing-check">&#x2705;</span> <strong>Produtos e combos ilimitados</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> Insumos, preparos e embalagens sem limite</li>
-            <li><span class="pricing-check">&#x2705;</span> Ficha técnica completa com custo automático</li>
-            <li><span class="pricing-check">&#x2705;</span> Preço sugerido em cada produto</li>
-            <li><span class="pricing-check">&#x2705;</span> Painel financeiro com custo e margem</li>
-            <li><span class="pricing-check">&#x2705;</span> <strong>Delivery: iFood, Rappi e entrega própria</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> <strong>Lista de compras automática</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> <strong>Relatórios e fichas em PDF</strong></li>
-            <li><span class="pricing-check">&#x2b50;</span> <strong>Ranking de produtos: o que vende mais e o que dá mais lucro</strong></li>
-            <li><span class="pricing-check">&#x2705;</span> Funciona no celular e no computador</li>
-            <li><span class="pricing-check">&#x2705;</span> Suporte por e-mail</li>
+    <!-- ========== VÍDEO ========== -->
+    <!-- Só a capa carrega com a página; o player do YouTube (versão sem cookie) entra no clique. -->
+    <section class="section section-soft" id="video">
+      <div class="container">
+        <h2 class="section-title">Veja funcionando em 5 minutos</h2>
+        <div class="video-demo">
+          <button type="button" class="video-facade" data-video-id="qG2BFhvEFkU" aria-label="Assistir o vídeo: do primeiro acesso ao preço certo do seu produto">
+            <img src="https://i.ytimg.com/vi/qG2BFhvEFkU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <span class="video-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="video-duration" aria-hidden="true">4:48</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PARA QUEM É ========== -->
+    <section class="section" id="para-quem">
+      <div class="container">
+        <h2 class="section-title">Para quem vende comida</h2>
+        <ul class="chips">
+          <li>Confeitaria</li>
+          <li>Hamburgueria</li>
+          <li>Marmitaria</li>
+          <li>Padaria</li>
+          <li>Açaí</li>
+          <li>Pizzaria</li>
+          <li>Cafeteria</li>
+          <li>Restaurante</li>
+          <li>Salgados</li>
+          <li>Sorveteria</li>
+          <li>Comida japonesa</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== PREÇO ========== -->
+    <!-- Modelo desde 10/12/2026: sem plano grátis. Teste de 7 dias com tudo liberado,
+         depois só leitura até assinar o Pro (único plano pago). -->
+    <section class="section section-soft" id="planos">
+      <div class="container">
+        <h2 class="section-title">Um plano só, com tudo</h2>
+        <div class="price-card">
+          <p class="price-trial">7 dias grátis, sem cartão</p>
+          <h3 class="price-name">Depois, Pro por</h3>
+          <p class="price-value">
+            <span class="price-amount">R$ 29,90</span><span class="price-period">/mês no cartão</span>
+          </p>
+          <p class="price-annual">ou <strong>R$ 299,00/ano</strong> no Pix <span class="price-badge">2 meses grátis</span></p>
+          <ul class="price-features">
+            <li>Produtos ilimitados</li>
+            <li>Delivery com a comissão de cada app</li>
+            <li>Lista de compras</li>
+            <li>Fichas em PDF</li>
           </ul>
-          <a href="https://app.precificaiapp.com/register" class="btn btn-primary">Começar 7 dias grátis</a>
-          <div class="pricing-guarantee">Cancele quando quiser. O acesso continua até o fim do período pago.</div>
+          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-block">Testar 7 dias grátis</a>
+          <p class="price-note">Depois do teste, se não assinar, sua conta fica só para ver — nada é apagado.</p>
         </div>
       </div>
+    </section>
 
-      <p class="pricing-note animate-on-scroll">Sem cartão pra começar. Você só paga se decidir assinar.</p>
-    </div>
-  </section>
-
-  <!-- Sessão 28.8 — Seção 'Credibilidade' REMOVIDA por redundância
-       (repetia features já listadas em Funcionalidades + Benefícios). -->
-
-
-  <!-- ========== FAQ ========== -->
-  <section class="section section-dark" id="faq">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-label">Dúvidas frequentes</span>
-        <h2 class="section-title">Perguntas que todo mundo faz</h2>
-        <p class="section-subtitle">Se a sua dúvida não estiver aqui, manda pra gente no <a href="mailto:contato@precificaiapp.com" style="color: var(--primary-mid); text-decoration: underline;">contato@precificaiapp.com</a></p>
+    <!-- ========== DÚVIDAS ========== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section-title">Dúvidas</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Preciso de cartão para testar?</summary>
+            <p>Não. Você cria a conta e usa tudo por 7 dias sem cadastrar cartão.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Funciona no celular?</summary>
+            <p>Sim. Funciona no celular e no computador, e seus dados ficam salvos na nuvem.</p>
+          </details>
+          <details class="faq-item">
+            <summary>E se eu não assinar depois do teste?</summary>
+            <p>Sua conta fica só para ver: você continua vendo tudo, mas não edita. Nada é apagado.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Posso cancelar quando quiser?</summary>
+            <p>Sim, sem fidelidade e sem burocracia. O acesso continua até o fim do período pago.</p>
+          </details>
+        </div>
+        <p class="faq-contact">Outra dúvida? <a href="mailto:contato@precificaiapp.com">contato@precificaiapp.com</a></p>
       </div>
+    </section>
 
-      <div class="faq-list animate-on-scroll">
-        <div class="faq-item">
-          <button class="faq-question">
-            Preciso preencher tudo para começar a usar?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Não! Você pode começar cadastrando apenas seus insumos e produtos principais. O sistema funciona com o que você tiver e vai ficando mais completo conforme você adiciona informações. Em 5 minutos você já vê resultado.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            É muito complicado de usar?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>De jeito nenhum. O Precificaí foi feito para quem não quer complicação. Se você sabe usar WhatsApp, sabe usar o sistema. Nada de fórmulas, gráficos confusos ou menus complicados.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            O sistema serve para delivery?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Sim! O módulo de Delivery permite configurar taxas de plataformas (iFood, Rappi, etc.), custo de embalagem extra e frete. O sistema calcula o preço que você precisa cobrar no delivery para manter sua margem.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Como funcionam os 7 dias grátis?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Ao criar a conta, voc&ecirc; usa tudo por <strong>7 dias</strong>, sem cart&atilde;o. Depois disso, a conta fica s&oacute; leitura: voc&ecirc; continua vendo tudo, mas n&atilde;o edita. Nada &eacute; apagado. Para voltar a editar, assine o Pro por <strong>R$ 29,90 por m&ecirc;s</strong> no cart&atilde;o ou <strong>R$ 299,00 por ano</strong> no Pix.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            E se eu não gostar? Tem fidelidade?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Sem fidelidade nenhuma. Você cancela quando quiser, sem burocracia. O acesso continua até o fim do período que você já pagou. E para testar os 7 dias grátis, você não precisa de cartão.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Funciona para qual tipo de neg&oacute;cio?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Sim! O Precifica&iacute; foi feito para qualquer neg&oacute;cio de alimenta&ccedil;&atilde;o: confeitarias, hamburguerias, pizzarias, restaurantes, padarias, marmitarias, a&ccedil;a&iacute;terias, cafeterias, sorveterias, salgaderias, culin&aacute;ria japonesa e opera&ccedil;&otilde;es de delivery. Cada um com Kit de In&iacute;cio pr&oacute;prio &mdash; insumos, embalagens, preparos e produtos de exemplo.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Funciona no celular?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>Sim. O sistema funciona no navegador do celular, tablet ou computador. Seus dados ficam sincronizados na nuvem. Acesse de onde quiser, a qualquer hora.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            Substitui o contador?
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="faq-answer">
-            <p>O Precificaí trabalha junto com seu contador. Enquanto ele cuida de impostos, folha e obrigações, o Precificaí garante que cada produto tenha a margem certa pra você ter lucro. São funções diferentes que se complementam.</p>
-          </div>
-        </div>
+    <!-- ========== CTA FINAL ========== -->
+    <section class="cta-section" id="entrar">
+      <div class="container">
+        <h2>Descubra hoje se está cobrando certo.</h2>
+        <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg" id="cta-final">Testar 7 dias grátis</a>
+        <p class="cta-note">Sem cartão &middot; Cancele quando quiser</p>
+        <p class="cta-login">Já tem conta? <a href="https://app.precificaiapp.com/login">Entrar</a></p>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ========== CTA FINAL ========== -->
-  <section class="cta-section" id="entrar">
-    <div class="container">
-      <div class="cta-content animate-on-scroll">
-        <h2>Em 5 minutos você sabe o preço certo de cada produto.</h2>
-        <p>7 dias gr&aacute;tis com tudo liberado. Sem cart&atilde;o. Depois, R$ 29,90 por m&ecirc;s. Sem fidelidade.</p>
-        <div class="cta-buttons">
-          <a href="https://app.precificaiapp.com/register" class="btn btn-primary btn-lg" id="cta-final">Começar 7 dias grátis</a>
-          <a href="#planos" class="btn btn-secondary">Ver preço</a>
-        </div>
-        <div class="cta-trust-line">
-          <span>Sem cartão</span>
-          <span>Em conformidade com a LGPD</span>
-          <span>Cancele quando quiser</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
+  <!-- ========== RODAPÉ ========== -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-logo">
-        <img src="assets/images/logo-nova-branca.png"
-             alt="Precificaí">
-      </div>
-      <p class="footer-text">&copy; 2026 Precificaí. Todos os direitos reservados.<br>APLICAI CONSULTORIA E TREINAMENTO LTDA &middot; CNPJ 53.054.196/0001-63</p>
+      <img class="footer-logo" src="assets/images/logo-nova-branca.png" alt="Precificaí" width="132" height="32">
       <ul class="footer-links">
         <li><a href="https://app.precificaiapp.com/termos">Termos de uso</a></li>
         <li><a href="https://app.precificaiapp.com/privacy">Privacidade</a></li>
         <li><a href="mailto:suporte@precificaiapp.com">Suporte</a></li>
         <li><a href="https://www.instagram.com/precificai.app/" class="footer-instagram" target="_blank" rel="noopener noreferrer" aria-label="Precificaí no Instagram (@precificai.app)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>@precificai.app</a></li>
       </ul>
+      <p class="footer-text">&copy; 2026 Precificaí &middot; APLICAI CONSULTORIA E TREINAMENTO LTDA &middot; CNPJ 53.054.196/0001-63</p>
     </div>
   </footer>
 
-  <!-- ========== FLOATING CTA ========== -->
+  <!-- ========== CTA FIXO (aparece depois do topo) ========== -->
   <a href="https://app.precificaiapp.com/register" class="floating-cta" id="floatingCta">
-    <span>Começar 7 dias grátis &#x2192;</span>
+    <span>Testar 7 dias grátis &#x2192;</span>
   </a>
 
   <!-- ========== SCRIPTS ========== -->
